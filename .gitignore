@@ -1,0 +1,26 @@
+# Keep this public repo scoped to the frontend for now.
+*
+
+!.gitignore
+!web-landing/
+
+web-landing/*
+!web-landing/.gitignore
+!web-landing/README.md
+!web-landing/package.json
+!web-landing/package-lock.json
+!web-landing/index.html
+!web-landing/vite.config.ts
+!web-landing/eslint.config.js
+!web-landing/tsconfig.json
+!web-landing/tsconfig.app.json
+!web-landing/tsconfig.node.json
+!web-landing/public/
+!web-landing/public/**
+!web-landing/src/
+!web-landing/src/**
+
+**/node_modules/
+**/dist/
+**/.vercel/
+**/.DS_Store
